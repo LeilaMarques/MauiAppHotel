@@ -89,6 +89,8 @@
 
                 <Button Text="Avançar" Clicked="Button_Clicked"   />
 
+                <Button Margin="5" Text="Sobre" Clicked="Button_Sobre"   />
+
             </VerticalStackLayout>
         </Frame>
 
