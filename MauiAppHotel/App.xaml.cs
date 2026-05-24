@@ -9,26 +9,26 @@ namespace MauiAppHotel
             new Quarto()
             {
                 Descricao = "Suíte Super Luxo",
-                ValorDiariaAdulto = 110.0,
-                ValorDiariaCrianca = 55.0
+                ValorDiariaAdulto = 1100.0,
+                ValorDiariaCrianca = 550.0
             },
             new Quarto()
             {
                 Descricao = "Suíte Luxo",
-                ValorDiariaAdulto = 80.0,
-                ValorDiariaCrianca = 40.0
+                ValorDiariaAdulto = 800.0,
+                ValorDiariaCrianca = 400.0
             },
             new Quarto()
             {
                 Descricao = "Suíte Single",
-                ValorDiariaAdulto = 50,
-                ValorDiariaCrianca = 25
+                ValorDiariaAdulto = 500,
+                ValorDiariaCrianca = 250
             },
             new Quarto()
             {
                 Descricao = "Suíte Crise",
-                ValorDiariaAdulto = 25,
-                ValorDiariaCrianca = 12.5
+                ValorDiariaAdulto = 250,
+                ValorDiariaCrianca = 120.5
             }
         };
 

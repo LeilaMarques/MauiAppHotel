@@ -10,7 +10,7 @@
         <Label Text="Sobre"
            FontFamily="Kalam"
            FontSize="50"
-           TextColor="{StaticResource Primary}" />
+           TextColor="LightSeaGreen" />
 
         <Frame Padding="10">
             <VerticalStackLayout>
@@ -24,7 +24,7 @@
                     VerticalOptions="Center" 
                     HorizontalOptions="Center" />
                 <Label 
-                    Text="Ano de Desenvolvimento: 2026"
+                    Text="*Ano de Desenvolvimento: 2026*"
                     VerticalOptions="Center" 
                     HorizontalOptions="Center" />
             </VerticalStackLayout>
